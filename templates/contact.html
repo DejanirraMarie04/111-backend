@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %} 
+    Contact Page
+{% endblock title %}    
+
+{% block content %}
+    <h1 class="text-center text-bg-info p-3">Contact Information</h1>
+    <p class="text-center fw-semibold">Feel free to reach out to me through any of the following contact information:</p>
+    <div class="d-flex justify-content-center">
+        <ul class="list-group w-50">
+            <li class="list-group-item fst-italic fw-medium"><strong>Email:</strong> {{ contact.email }}</li>
+            <li class="list-group-item fst-italic fw-medium"><strong>Phone:</strong> {{ contact.phone }}</li>
+            <li class="list-group-item fst-italic fw-medium"><strong>Address:</strong> {{ contact.address }}</li>
+        </ul>
+    </div>
+{% endblock content %}
