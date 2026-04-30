@@ -5,13 +5,14 @@
 {% endblock title %}    
 
 {% block content %}
-    <h1 class="text-center text-bg-info p-3">Contact Information</h1>
+    <h1 class="text-center fst-italic" style="color: #af41ee;">Contact Information</h1>
     <p class="text-center fw-semibold">Feel free to reach out to me through any of the following contact information:</p>
     <div class="d-flex justify-content-center">
-        <ul class="list-group w-50">
-            <li class="list-group-item fst-italic fw-medium"><strong>Email:</strong> {{ contact.email }}</li>
-            <li class="list-group-item fst-italic fw-medium"><strong>Phone:</strong> {{ contact.phone }}</li>
-            <li class="list-group-item fst-italic fw-medium"><strong>Address:</strong> {{ contact.address }}</li>
+        <ul class="list-group w-50 text-center">
+    <p class="container text-center fst-italic fw-semibold" style="color: #d63384;">
+            <li class="list-group-item fst-italic fw-medium" style="color: #d63384;"><strong>Email:</strong> {{ contact.email }}</li>
+            <li class="list-group-item fst-italic fw-medium" style="color: #d63384;"><strong>Phone:</strong> {{ contact.phone }}</li>
+            <li class="list-group-item fst-italic fw-medium" style="color: #d63384;"><strong>Address:</strong> {{ contact.address }}</li>
         </ul>
     </div>
 {% endblock content %}
